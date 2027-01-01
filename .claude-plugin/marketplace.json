@@ -1,0 +1,13 @@
+{
+  "name": "smartbizai-marketplace",
+  "owner": {
+    "name": "ClawKingAI"
+  },
+  "plugins": [
+    {
+      "name": "smartbizai",
+      "source": "./",
+      "description": "A web application for creating intelligent AI assistants tailored to a business, built with React, TypeScript, and Tailwind CSS."
+    }
+  ]
+}
