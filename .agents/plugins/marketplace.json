@@ -1,0 +1,20 @@
+{
+  "name": "smartbizai-marketplace",
+  "interface": {
+    "displayName": "Smart Business Assistant Builder"
+  },
+  "plugins": [
+    {
+      "name": "smartbizai",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

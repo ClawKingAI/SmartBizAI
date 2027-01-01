@@ -1,0 +1,7 @@
+{
+  "name": "smartbizai",
+  "description": "A web application for creating intelligent AI assistants tailored to a business, built with React, TypeScript, and Tailwind CSS.",
+  "version": "0.0.0",
+  "repository": "https://github.com/ClawKingAI/SmartBizAI",
+  "skills": "./skills/"
+}
