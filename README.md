@@ -257,7 +257,7 @@ Compatibility below means the repository ships the file format documented by tha
 - Commercial services: [BLANK: ask David: does SmartBizAI offer commercial services?]
 - Pro version: [BLANK: ask David: is there a Pro version of SmartBizAI, and what does it include?]
 - Pricing: [BLANK: ask David: approved prices for this repository, if any]
-- Contact: the original project README says to email support@kingdomlife.site or join the Discord community. [BLANK: ask David: Discord community URL]
+- Contact: [BLANK: ask David: support contact for SmartBizAI]. The original project README also mentions joining the Discord community. [BLANK: ask David: Discord community URL]
 
 ## Six-Skill Orchestration
 

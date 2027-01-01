@@ -342,8 +342,8 @@ def validate(root,allow_template=False,strict=False):
                     if pat.search(scrub):
                         err(f"{f}:{n}",f"possible unverified {label}; remove it or record its real source in verified_claims")
                         break
-            if re.search(r"https?://(?:www\.)?kingdomlife\.site(?:[/\s)\"']|$)",line,re.I):
-                err(f"{f}:{n}","links to the bare kingdomlife.site domain")
+            if re.search(r"(?<![A-Za-z0-9-]\.)(?:www\.)?kingdomlife\.site\b",line,re.I):
+                err(f"{f}:{n}","uses or links the bare kingdomlife.site domain")
             blanks=ANY_BLANK.findall(line)
             for b in blanks:
                 if ALLOWED_BLANK.fullmatch(b) and not strict:
